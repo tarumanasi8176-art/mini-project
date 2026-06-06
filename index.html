@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Foodie</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#foods">Order Foods</a></li>
+            <li><a href="#cart">Cart</a></li>
+            <li><a href="#">Special Menu</a></li>
+        </ul>
+    </nav>
+
+    <section id="foods">
+        <h1>Order Your Favorite Food</h1>
+        <div id="foodContainer"></div>
+    </section>
+
+    <section id="details">
+        <h2>Food Details</h2>
+        <div id="foodDetails"></div>
+    </section>
+
+    <section id="cart">
+        <h2>Cart</h2>
+        <div id="cartItems"></div>
+        <h3 id="total">Total: ₹0</h3>
+        <button onclick="showSummary()">Order Summary</button>
+    </section>
+
+    <section id="summary"></section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
